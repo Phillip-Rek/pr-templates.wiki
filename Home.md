@@ -55,3 +55,9 @@ Here is an example below. Remember, the data is passed as a parameter when calli
 ```
 <div>{{ username }}</div>
 ```
+If you want to use dynamic data on the property or style of an html element, you use JavaScript syntax ${data}
+For example:
+
+```
+<div class="${data}">Hello World</div>
+```
