@@ -42,4 +42,16 @@ app.get("/", function (req, res) {
 
 
 ```
-Pr Templates uses html file extension.
+
+> [!NOTE]
+> Pr Templates uses html file extension, and it basically extends on the html syntax. 
+> However, jinja extension can also work very well and it has great text highlighting.
+
+## Displaying dynamic data
+
+To display dynamic data, you use the curly braces, {{ data }}. 
+Here is an example below. Remember, the data is passed as a parameter when calling the render function.
+
+```
+<div>{{ username }}</div>
+```
