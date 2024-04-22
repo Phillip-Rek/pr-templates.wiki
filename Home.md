@@ -149,3 +149,11 @@ This is basically JavaScript, except of the call keyword.
 The 'call' keyword is important because without it you'll have an error. 
 The call keyword is made for calling templates, but it's not made for calling functions passed 
 in the render function.
+
+## Comments
+
+Pr Templates uses html comments. 
+
+```
+<!-- this is a comment -->
+```
