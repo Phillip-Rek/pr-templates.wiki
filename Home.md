@@ -102,3 +102,49 @@ Both 'for of' and traditional JavaScript for loops can work with Pr Templates.
     {% end_for %} 
 </nav>
 ```
+
+## Includes
+
+When including pr templates files, we need to add the file extension. 
+Also, we need to use absolute path instead of a relative path.
+Here is how to include a Pr Template file
+
+```
+{% include("./views/parts/index.html") %}
+```
+
+## Reusable code / Templates / Functions
+
+Pr Templates supports code re-usability to avoid repeating yourself. 
+In programming, we use functions to avoid repeating ourselves. 
+
+Just like in JavaScript programming, Pr Templates has functions. 
+However, the keyword we use for instead of the function keyword is 'template'
+
+Here is an example of how to use templates in Pr Templates.
+
+```
+{% template navBar(pages) %}
+    <nav>
+        {% for(let page of pages) %}
+            <a href="${page.url}">{{ page.name }}</a>
+        {% end_for %} 
+    </nav>
+{% end_template %}
+```
+
+In the above example, we declared a template or a function called 'navBar', 
+which receives an array of pages as an argument.
+[!IMPORTANT]
+> The function/template will not run unless you call it and pass the parameters
+
+Here is how to call the above function
+
+```
+{% call: navBar([{ name: "Home", url: "/" }, { name: "About", url: "about" }]) %}
+```
+
+This is basically JavaScript, except of the call keyword. 
+The 'call' keyword is important because without it you'll have an error. 
+The call keyword is made for calling templates, but it's not made for calling functions passed 
+in the render function.
