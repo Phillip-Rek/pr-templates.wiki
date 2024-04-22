@@ -82,3 +82,13 @@ Here is an example below
 
 We use for loops for iterating through arrays. 
 Both 'for of' and traditional JavaScript for loops can work with Pr Templates.
+
+### Here is how to use for of loop
+
+```
+<nav>
+    {% for(let page of pages) %}
+        <div>{{ page }}</div>
+    {% end_for %}
+</nav>
+```
