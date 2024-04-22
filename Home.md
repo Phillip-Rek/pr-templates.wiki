@@ -135,7 +135,8 @@ Here is an example of how to use templates in Pr Templates.
 
 In the above example, we declared a template or a function called 'navBar', 
 which receives an array of pages as an argument.
-[!IMPORTANT]
+
+> [!IMPORTANT]
 > The function/template will not run unless you call it and pass the parameters
 
 Here is how to call the above function
