@@ -42,4 +42,4 @@ app.get("/", function (req, res) {
 
 
 ```
-
+Pr Templates uses html file extension.
