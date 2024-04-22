@@ -92,3 +92,13 @@ Both 'for of' and traditional JavaScript for loops can work with Pr Templates.
     {% end_for %}
 </nav>
 ```
+
+### Here is how to use a traditional JavaScript for loop
+
+```
+<nav>
+    {% for(let i=0; i < pages.length; i++) %}
+        <div>{{ pages[i] }}</div>
+    {% end_for %} 
+</nav>
+```
