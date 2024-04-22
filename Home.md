@@ -28,6 +28,6 @@ Here is how to import Pr Templates in node js
 
 After importing the engine, add these lines of code:
 
-`app.engine('html', engine);
-app.set('view engine', 'html');
-app.set('views', 'views');`
+`app.engine('html', engine);`
+`app.set('view engine', 'html');`
+`app.set('views', 'views');`
