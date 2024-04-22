@@ -61,3 +61,18 @@ For example:
 ```
 <div class="${data}">Hello World</div>
 ```
+
+## Conditionals
+
+For conditionals, we use JavaScript these keywords: if, else if, else, end_if. 
+Here is an example below
+
+```
+{% if(name === "Octavia") %}
+    <div>This is Octavia</div>
+{% else if(name === "Chriss") %}
+    <div>This is Chriss</div>
+{% else %}
+    <div>This is a guest</div>
+{% end_if %}
+```
