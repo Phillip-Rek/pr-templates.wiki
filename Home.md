@@ -76,3 +76,9 @@ Here is an example below
     <div>This is a guest</div>
 {% end_if %}
 ```
+
+
+## Iteration
+
+We use for loops for iterating through arrays. 
+Both 'for of' and traditional JavaScript for loops can work with Pr Templates.
