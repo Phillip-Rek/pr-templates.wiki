@@ -30,7 +30,7 @@ After importing the engine, add these lines of code:
 ```
 import { engine } from "perthite-2";
 
-app.engine('html', engine);
+app.engine('html', engine(app));
 app.set('view engine', 'html');
 app.set('views', 'views');
 
